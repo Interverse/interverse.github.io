@@ -25,10 +25,6 @@ registerLocale("de", {
   "prim.desc":
     "Wandelt ein PNG in eine <code>.gia</code>-Datei aus Kreisen, Quadraten oder Dreiecken um.",
 
-  "pixel.title": "Pixelbild zu UI <code>.gia</code>",
-  "pixel.desc":
-    "Wandelt ein PNG in eine <code>.gia</code>-Datei aus quadratischen UI-Elementen um.",
-
   "ease.title": "Easing-Labor",
   "ease.desc":
     "Erkunden Sie Beschleunigungskurven und erstellen Sie mehrpunktige Bewegungsabläufe in einem visuellen Editor.",

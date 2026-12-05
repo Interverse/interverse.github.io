@@ -25,10 +25,6 @@ registerLocale("tr", {
   "prim.desc":
     "Bir PNG'yi daire, kare veya üçgenlerden oluşan bir <code>.gia</code> dosyasına dönüştürür.",
 
-  "pixel.title": "Piksel Görselden UI <code>.gia</code>",
-  "pixel.desc":
-    "Bir PNG'yi kare UI öğelerinden oluşan bir <code>.gia</code> dosyasına dönüştürür.",
-
   "ease.title": "Yumuşatma Laboratuvarı",
   "ease.desc":
     "Yumuşatma eğrilerini keşfedin ve görsel bir düzenleyicide çok noktalı hareketler oluşturun.",

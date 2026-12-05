@@ -25,10 +25,6 @@ registerLocale("fr", {
   "prim.desc":
     "Convertit un PNG en fichier <code>.gia</code> composé de cercles, de carrés ou de triangles.",
 
-  "pixel.title": "Image pixel vers UI <code>.gia</code>",
-  "pixel.desc":
-    "Convertit un PNG en fichier <code>.gia</code> composé d'éléments d'UI carrés.",
-
   "ease.title": "Laboratoire d’interpolation",
   "ease.desc":
     "Explorez les courbes d’accélération et créez des mouvements multipoints dans un éditeur visuel.",

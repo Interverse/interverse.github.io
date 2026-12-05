@@ -22,9 +22,6 @@ registerLocale("zht", {
   "prim.title": "圖片轉基礎形狀 UI <code>.gia</code>",
   "prim.desc": "將 PNG 轉換為由圓形、方形或三角形構成的 <code>.gia</code> 檔案。",
 
-  "pixel.title": "像素圖轉 UI <code>.gia</code>",
-  "pixel.desc": "將 PNG 轉換為由方形 UI 元件構成的 <code>.gia</code> 檔案。",
-
   "ease.title": "緩動實驗室",
   "ease.desc": "探索緩動曲線，並在視覺化編輯器中建立多節點動畫。",
 

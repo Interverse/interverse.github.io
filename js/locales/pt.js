@@ -25,10 +25,6 @@ registerLocale("pt", {
   "prim.desc":
     "Converta um PNG em um arquivo <code>.gia</code> composto por círculos, quadrados ou triângulos.",
 
-  "pixel.title": "Imagem pixel para UI <code>.gia</code>",
-  "pixel.desc":
-    "Converta um PNG em um arquivo <code>.gia</code> composto por elementos de UI quadrados.",
-
   "ease.title": "Laboratório de suavização",
   "ease.desc":
     "Explore curvas de suavização e crie movimentos multiponto em um editor visual.",

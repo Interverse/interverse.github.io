@@ -15,7 +15,6 @@ Lua docs because its easing curves are the client Lua API's `EaseType`s.
 | ----------------------------------- | ------------------------------------------------------------------- |
 | 3D Models & Sprites to `.gia`       | https://interverse.github.io/miliastra-3d-model-to-gia              |
 | Image to Primitive Shapes UI `.gia` | https://interverse.github.io/miliastra-image-to-primitive-shape-ui/ |
-| Pixel Image to UI `.gia`            | https://interverse.github.io/miliastra-image-to-gia/                |
 
 **Edit & Convert**
 

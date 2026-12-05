@@ -25,10 +25,6 @@ registerLocale("id", {
   "prim.desc":
     "Ubah PNG menjadi file <code>.gia</code> yang tersusun dari lingkaran, persegi, atau segitiga.",
 
-  "pixel.title": "Gambar Piksel ke UI <code>.gia</code>",
-  "pixel.desc":
-    "Ubah PNG menjadi file <code>.gia</code> yang tersusun dari elemen UI persegi.",
-
   "ease.title": "Lab Easing",
   "ease.desc":
     "Jelajahi kurva easing dan buat gerakan multi-titik dalam editor visual.",

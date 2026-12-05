@@ -25,10 +25,6 @@ registerLocale("it", {
   "prim.desc":
     "Converte un PNG in un file <code>.gia</code> composto da cerchi, quadrati o triangoli.",
 
-  "pixel.title": "Immagine pixel in UI <code>.gia</code>",
-  "pixel.desc":
-    "Converte un PNG in un file <code>.gia</code> composto da elementi UI quadrati.",
-
   "ease.title": "Laboratorio di interpolazione",
   "ease.desc":
     "Esplora le curve di interpolazione e crea movimenti multipunto in un editor visuale.",

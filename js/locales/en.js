@@ -25,10 +25,6 @@ registerLocale("en", {
   "prim.desc":
     "Convert a PNG into a <code>.gia</code> file built from circles, squares, or triangles.",
 
-  "pixel.title": "Pixel Image to UI <code>.gia</code>",
-  "pixel.desc":
-    "Convert a PNG into a <code>.gia</code> file built from square UI shapes.",
-
   "ease.title": "Ease Lab",
   "ease.desc":
     "Explore easing curves and build multi-point motion in a visual editor.",

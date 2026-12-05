@@ -25,10 +25,6 @@ registerLocale("ko", {
   "prim.desc":
     "PNG를 원·사각형·삼각형으로 구성된 <code>.gia</code> 파일로 변환합니다.",
 
-  "pixel.title": "픽셀 이미지 → UI <code>.gia</code>",
-  "pixel.desc":
-    "PNG를 정사각형 UI 요소로 구성된 <code>.gia</code> 파일로 변환합니다.",
-
   "ease.title": "이징 랩",
   "ease.desc":
     "이징 곡선을 탐색하고 비주얼 편집기에서 다중 지점 모션을 제작하세요.",

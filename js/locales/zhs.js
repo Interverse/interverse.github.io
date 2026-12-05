@@ -22,9 +22,6 @@ registerLocale("zhs", {
   "prim.title": "图片转基础形状 UI <code>.gia</code>",
   "prim.desc": "将 PNG 转换为由圆形、方形或三角形构成的 <code>.gia</code> 文件。",
 
-  "pixel.title": "像素图转 UI <code>.gia</code>",
-  "pixel.desc": "将 PNG 转换为由方形 UI 元素构成的 <code>.gia</code> 文件。",
-
   "ease.title": "缓动实验室",
   "ease.desc": "探索缓动曲线，并在可视化编辑器中创建多节点动画。",
 

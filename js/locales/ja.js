@@ -25,10 +25,6 @@ registerLocale("ja", {
   "prim.desc":
     "PNG を円・四角形・三角形で構成された <code>.gia</code> ファイルに変換します。",
 
-  "pixel.title": "ピクセル画像 → UI <code>.gia</code>",
-  "pixel.desc":
-    "PNG を正方形の UI 要素で構成された <code>.gia</code> ファイルに変換します。",
-
   "ease.title": "イージングラボ",
   "ease.desc":
     "イージングカーブを確認し、ビジュアルエディターで複数ポイントのモーションを作成できます。",

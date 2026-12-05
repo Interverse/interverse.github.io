@@ -25,10 +25,6 @@ registerLocale("vi", {
   "prim.desc":
     "Chuyển PNG thành tệp <code>.gia</code> tạo từ hình tròn, hình vuông hoặc tam giác.",
 
-  "pixel.title": "Ảnh pixel sang UI <code>.gia</code>",
-  "pixel.desc":
-    "Chuyển PNG thành tệp <code>.gia</code> tạo từ các phần tử UI hình vuông.",
-
   "ease.title": "Phòng lab chuyển động",
   "ease.desc":
     "Khám phá các đường cong chuyển động và tạo chuyển động đa điểm trong trình chỉnh sửa trực quan.",
